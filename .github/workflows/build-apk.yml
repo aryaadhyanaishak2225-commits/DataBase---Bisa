@@ -29,11 +29,11 @@ jobs:
 
       - name: Prepare source folders
         run: |
-          mkdir -p lib/models lib/services test
-          cp customer.dart lib/models/customer.dart
+          
+      - name: Prepare source folders
+        run: |
+          mkdir -p lib/services
           cp database_service.dart lib/services/database_service.dart
-          cp report_service.dart lib/services/report_service.dart
-          rm -f test/widget_test.dart
 
       - name: Set app name
         run: |
